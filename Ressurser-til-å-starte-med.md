@@ -1,5 +1,8 @@
 Her legger vi ut lenker og gode råd til hverandre.
 
+# Lære: Python
+* [Google's Python Class](https://developers.google.com/edu/python/)
+
 # Kilder til offentlig data
 * [Qumio](https://stat.qumio.com/) - fra nordiske land (og Albania), går an å laste ned ulike sett
 
