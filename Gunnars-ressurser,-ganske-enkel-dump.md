@@ -9,45 +9,41 @@ I bruksmåte skiller R (og S) seg også fra statistikkpakkene nevnt ovenfor ved 
 
 Kildekoden til R er fritt tilgjengelig under GNU General Public License. Den finnes i kompilerte utgaver for Macintosh, Windows og de fleste Unix-variantene. [Offisiell side](https://www.r-project.org/).
 
-
 [RStudio](https://www.rstudio.com/) develops free and open tools for R and enterprise-ready professional products for teams to scale and share work.
 
+## Videoer:
 
-Videoer:
+## White papers / Dokumentasjon
 
-White papers / Dokumentasjon
+# Front end development / Editors
 
-
-
-Front end development / Editors
-
-Foundation 6 
+## Foundation 6 
  
 Foundation is a responsive front-end framework. A front-end Framework is a collection of HTML, CSS, and JavaScript containing design patterns that you can build upon. Sites built on Foundation work great on multiple devices including desktop and laptop computers, tablets, and mobile phones because it is a responsive framework that uses CSS media queries and a mobile-first approach. Designers can create unique designs for a variety of screen sizes, ensuring a smooth experience no matter the device.
 http://foundation.zurb.com/
 
-Atom
+## Atom
  
 Atom is a text editor that's modern, approachable, yet hackable to the core—a tool you can customize to do anything but also use productively without ever touching a config file.
 https://atom.io/
 
-Notepad++
+## Notepad++
 Notepad++ is a free source code editor,and Notepad replacement that supports several languages. Running in the MS Windows environment, its use is governed by GPL License.
 Based on the powerful editing component Scintilla, Notepad++ is written in C++ and uses pure Win32 API and STL which ensures a higher execution speed and smaller program size. By optimizing as many routines as possible without losing user friendliness, 
 https://notepad-plus-plus.org/
 
-Sublime text 3
+## Sublime text 3
 Sublime Text is a sophisticated text editor for code, markup and prose.
 https://sublimetext.com/
 
-Database (Lokal og Skybasert)
+# Database (Lokal og Skybasert)
 •	MySQL database - https://www.youtube.com/watch?v=yPu6qV5byu4
 •	MySQL Worksbench
 •	Digital Ocean cloud - Cloud computing, simplified. Our products are designed to create a seamless experience for developers. https://www.digitalocean.com/
 •	MongoDB - Big data Database -https://www.mongodb.com/
 
 
-Cloud +IOT
+## Cloud +IOT
 Azure 
 https://www.youtube.com/watch?v=7V8HikBP1vQ
 Amazon AWT
